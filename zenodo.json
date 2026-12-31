@@ -1,0 +1,21 @@
+{
+  "title": "Parametric Pell Reductions for Sums of Three Cubes over Scaled Triangular Numbers: Lean 4 Formalization and Code",
+  "upload_type": "software",
+  "description": "Paper, Lean 4 formalization and Python scripts on sums of three cubes over scaled triangular numbers, using Pell equation reductions.",
+  "creators": [
+    {
+      "name": "Krishna, Russel",
+      "affiliation": "Enkode Developers and Technologies Private Limited"
+    }
+  ],
+  "keywords": [
+    "sum of three cubes",
+    "triangular numbers",
+    "Pell equation",
+    "Lean 4",
+    "Mathlib",
+    "formal verification"
+  ],
+  "access_right": "open",
+  "license": "MIT"
+}
